@@ -61,7 +61,7 @@ typing-inspection==0.4.2
 typing_extensions==4.16.0
 tzdata==2026.3
 tzlocal==5.4.4
-ujson==5.13.0
+ujson==6.0.0
 urllib3==2.7.0
 uvicorn==0.52.0
 vine==5.1.0
